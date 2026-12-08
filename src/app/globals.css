@@ -1,0 +1,61 @@
+@import "tailwindcss";
+
+@theme inline {
+  --font-serif: var(--font-cormorant), Georgia, "Times New Roman", serif;
+  --font-sans: var(--font-jakarta), system-ui, -apple-system, sans-serif;
+
+  --color-ivory: #FAF8F5;
+  --color-linen: #F3EFEA;
+  --color-chalk: #FFFFFF;
+  --color-border-hairline: #E8E2D9;
+  --color-sand: #D8CBB8;
+  --color-brass: #B69B74;
+  --color-espresso: #22201E;
+  --color-stone: #6E685F;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    background-color: #FAF8F5;
+    color: #22201E;
+  }
+
+  body {
+    background-color: #FAF8F5;
+    color: #22201E;
+    font-family: var(--font-sans);
+    line-height: 1.7;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    overflow-x: hidden;
+  }
+
+  ::selection {
+    background-color: #D8CBB8;
+    color: #22201E;
+  }
+
+  h1, h2, h3, h4 {
+    font-family: var(--font-serif);
+    letter-spacing: -0.02em;
+  }
+}
+
+/* Luxury subtle warm shadow utility */
+.shadow-luxury {
+  box-shadow: 0 20px 40px -15px rgba(34, 32, 30, 0.06);
+}
+
+.shadow-luxury-hover {
+  box-shadow: 0 28px 54px -18px rgba(34, 32, 30, 0.11);
+}
+
+/* Hide scrollbars cleanly where horizontal carousel is used */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
